@@ -132,3 +132,101 @@
 {"level":"info","message":"::1 - - [29/Aug/2026:00:15:10 +0000] \"POST /api/auth/sign-in HTTP/1.1\" 200 100 \"-\" \"HTTPie\"","service":"acquisitions-api","timestamp":"2026-08-29T00:15:10.045Z"}
 {"level":"info","message":"User logged out successfully","service":"acquisitions-api","timestamp":"2026-08-29T00:15:18.783Z"}
 {"level":"info","message":"::1 - - [29/Aug/2026:00:15:18 +0000] \"POST /api/auth/sign-out HTTP/1.1\" 200 29 \"-\" \"HTTPie\"","service":"acquisitions-api","timestamp":"2026-08-29T00:15:18.784Z"}
+{"level":"info","message":"::1 - - [02/Sep/2026:01:40:41 +0000] \"GET /json/version HTTP/1.1\" - - \"-\" \"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Cursor/3.18.9 Chrome/144.0.7559.236 Electron/40.10.3 Safari/537.36\"","service":"acquisitions-api","timestamp":"2026-09-02T01:40:41.685Z"}
+{"level":"info","message":"::1 - - [02/Sep/2026:01:40:42 +0000] \"GET / HTTP/1.1\" - - \"-\" \"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Cursor/3.18.9 Chrome/144.0.7559.236 Electron/40.10.3 Safari/537.36\"","service":"acquisitions-api","timestamp":"2026-09-02T01:40:42.680Z"}
+{"level":"info","message":"Hello from Acquisitions!","service":"acquisitions-api","timestamp":"2026-09-02T01:40:43.024Z"}
+{"level":"info","message":"Hello from Acquisitions!","service":"acquisitions-api","timestamp":"2026-09-02T01:40:43.212Z"}
+{"level":"info","message":"::1 - - [02/Sep/2026:01:40:43 +0000] \"GET / HTTP/1.1\" 200 23 \"-\" \"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Cursor/3.18.9 Chrome/144.0.7559.236 Electron/40.10.3 Safari/537.36\"","service":"acquisitions-api","timestamp":"2026-09-02T01:40:43.215Z"}
+{"level":"info","message":"::1 - - [02/Sep/2026:01:40:43 +0000] \"GET /json/version HTTP/1.1\" 404 151 \"-\" \"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Cursor/3.18.9 Chrome/144.0.7559.236 Electron/40.10.3 Safari/537.36\"","service":"acquisitions-api","timestamp":"2026-09-02T01:40:43.249Z"}
+{"level":"info","message":"Hello from Acquisitions!","service":"acquisitions-api","timestamp":"2026-09-02T01:40:43.656Z"}
+{"level":"info","message":"::1 - - [02/Sep/2026:01:40:43 +0000] \"GET / HTTP/1.1\" 200 23 \"-\" \"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Cursor/3.18.9 Chrome/144.0.7559.236 Electron/40.10.3 Safari/537.36\"","service":"acquisitions-api","timestamp":"2026-09-02T01:40:43.658Z"}
+{"level":"info","message":"::1 - - [02/Sep/2026:01:40:43 +0000] \"GET /json/version HTTP/1.1\" 404 151 \"-\" \"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Cursor/3.18.9 Chrome/144.0.7559.236 Electron/40.10.3 Safari/537.36\"","service":"acquisitions-api","timestamp":"2026-09-02T01:40:43.660Z"}
+{"level":"info","message":"::1 - - [02/Sep/2026:01:40:48 +0000] \"GET /health HTTP/1.1\" 200 74 \"-\" \"HTTPie\"","service":"acquisitions-api","timestamp":"2026-09-02T01:40:48.070Z"}
+{"level":"info","message":"::1 - - [02/Sep/2026:01:40:50 +0000] \"GET /health HTTP/1.1\" 200 75 \"-\" \"HTTPie\"","service":"acquisitions-api","timestamp":"2026-09-02T01:40:50.032Z"}
+{"level":"info","message":"::1 - - [02/Sep/2026:01:40:50 +0000] \"GET /health HTTP/1.1\" 200 76 \"-\" \"HTTPie\"","service":"acquisitions-api","timestamp":"2026-09-02T01:40:50.921Z"}
+{"level":"info","message":"::1 - - [02/Sep/2026:01:40:51 +0000] \"GET /health HTTP/1.1\" 200 76 \"-\" \"HTTPie\"","service":"acquisitions-api","timestamp":"2026-09-02T01:40:51.346Z"}
+{"level":"info","message":"::1 - - [02/Sep/2026:01:40:51 +0000] \"GET /health HTTP/1.1\" 200 76 \"-\" \"HTTPie\"","service":"acquisitions-api","timestamp":"2026-09-02T01:40:51.985Z"}
+{"level":"info","message":"::1 - - [02/Sep/2026:01:40:52 +0000] \"GET /health HTTP/1.1\" 200 75 \"-\" \"HTTPie\"","service":"acquisitions-api","timestamp":"2026-09-02T01:40:52.650Z"}
+{"level":"info","message":"::1 - - [02/Sep/2026:01:40:53 +0000] \"GET /health HTTP/1.1\" 200 76 \"-\" \"HTTPie\"","service":"acquisitions-api","timestamp":"2026-09-02T01:40:53.277Z"}
+{"level":"info","message":"::1 - - [02/Sep/2026:01:40:53 +0000] \"GET /health HTTP/1.1\" 200 76 \"-\" \"HTTPie\"","service":"acquisitions-api","timestamp":"2026-09-02T01:40:53.878Z"}
+{"level":"info","message":"::1 - - [02/Sep/2026:01:40:54 +0000] \"GET /health HTTP/1.1\" 200 74 \"-\" \"HTTPie\"","service":"acquisitions-api","timestamp":"2026-09-02T01:40:54.471Z"}
+{"level":"info","message":"::1 - - [02/Sep/2026:01:40:55 +0000] \"GET /health HTTP/1.1\" 200 75 \"-\" \"HTTPie\"","service":"acquisitions-api","timestamp":"2026-09-02T01:40:55.091Z"}
+{"level":"info","message":"::1 - - [02/Sep/2026:01:40:55 +0000] \"GET /health HTTP/1.1\" 200 76 \"-\" \"HTTPie\"","service":"acquisitions-api","timestamp":"2026-09-02T01:40:55.739Z"}
+{"level":"info","message":"::1 - - [02/Sep/2026:01:40:56 +0000] \"GET /health HTTP/1.1\" 200 76 \"-\" \"HTTPie\"","service":"acquisitions-api","timestamp":"2026-09-02T01:40:56.551Z"}
+{"level":"info","message":"::1 - - [02/Sep/2026:01:40:56 +0000] \"GET /health HTTP/1.1\" 200 75 \"-\" \"HTTPie\"","service":"acquisitions-api","timestamp":"2026-09-02T01:40:56.966Z"}
+{"level":"info","message":"::1 - - [02/Sep/2026:01:40:57 +0000] \"GET /health HTTP/1.1\" 200 75 \"-\" \"HTTPie\"","service":"acquisitions-api","timestamp":"2026-09-02T01:40:57.583Z"}
+{"level":"info","message":"::1 - - [02/Sep/2026:01:40:58 +0000] \"GET /health HTTP/1.1\" 200 76 \"-\" \"HTTPie\"","service":"acquisitions-api","timestamp":"2026-09-02T01:40:58.001Z"}
+{"level":"info","message":"::1 - - [02/Sep/2026:01:40:58 +0000] \"GET /health HTTP/1.1\" 200 76 \"-\" \"HTTPie\"","service":"acquisitions-api","timestamp":"2026-09-02T01:40:58.605Z"}
+{"level":"info","message":"::1 - - [02/Sep/2026:01:40:59 +0000] \"GET /health HTTP/1.1\" 200 76 \"-\" \"HTTPie\"","service":"acquisitions-api","timestamp":"2026-09-02T01:40:59.094Z"}
+{"level":"info","message":"::1 - - [02/Sep/2026:01:40:59 +0000] \"GET /health HTTP/1.1\" 200 76 \"-\" \"HTTPie\"","service":"acquisitions-api","timestamp":"2026-09-02T01:40:59.597Z"}
+{"level":"info","message":"::1 - - [02/Sep/2026:01:41:00 +0000] \"GET /health HTTP/1.1\" 200 76 \"-\" \"HTTPie\"","service":"acquisitions-api","timestamp":"2026-09-02T01:41:00.240Z"}
+{"level":"info","message":"::1 - - [02/Sep/2026:01:41:00 +0000] \"GET /health HTTP/1.1\" 200 76 \"-\" \"HTTPie\"","service":"acquisitions-api","timestamp":"2026-09-02T01:41:00.754Z"}
+{"level":"info","message":"::1 - - [02/Sep/2026:01:41:01 +0000] \"GET /health HTTP/1.1\" 200 76 \"-\" \"HTTPie\"","service":"acquisitions-api","timestamp":"2026-09-02T01:41:01.194Z"}
+{"level":"info","message":"::1 - - [02/Sep/2026:01:41:01 +0000] \"GET /health HTTP/1.1\" 200 76 \"-\" \"HTTPie\"","service":"acquisitions-api","timestamp":"2026-09-02T01:41:01.728Z"}
+{"level":"info","message":"::1 - - [02/Sep/2026:01:41:02 +0000] \"GET /health HTTP/1.1\" 200 76 \"-\" \"HTTPie\"","service":"acquisitions-api","timestamp":"2026-09-02T01:41:02.599Z"}
+{"level":"info","message":"::1 - - [02/Sep/2026:01:41:03 +0000] \"GET /health HTTP/1.1\" 200 76 \"-\" \"HTTPie\"","service":"acquisitions-api","timestamp":"2026-09-02T01:41:03.115Z"}
+{"level":"info","message":"::1 - - [02/Sep/2026:01:41:03 +0000] \"GET /health HTTP/1.1\" 200 76 \"-\" \"HTTPie\"","service":"acquisitions-api","timestamp":"2026-09-02T01:41:03.612Z"}
+{"level":"info","message":"::1 - - [02/Sep/2026:01:41:04 +0000] \"GET /health HTTP/1.1\" 200 76 \"-\" \"HTTPie\"","service":"acquisitions-api","timestamp":"2026-09-02T01:41:04.119Z"}
+{"level":"info","message":"::1 - - [02/Sep/2026:01:41:04 +0000] \"GET /health HTTP/1.1\" 200 76 \"-\" \"HTTPie\"","service":"acquisitions-api","timestamp":"2026-09-02T01:41:04.665Z"}
+{"level":"info","message":"::1 - - [02/Sep/2026:01:41:05 +0000] \"GET /health HTTP/1.1\" 200 76 \"-\" \"HTTPie\"","service":"acquisitions-api","timestamp":"2026-09-02T01:41:05.346Z"}
+{"level":"info","message":"::1 - - [02/Sep/2026:01:41:05 +0000] \"GET /health HTTP/1.1\" 200 76 \"-\" \"HTTPie\"","service":"acquisitions-api","timestamp":"2026-09-02T01:41:05.725Z"}
+{"level":"info","message":"::1 - - [02/Sep/2026:01:41:06 +0000] \"GET /health HTTP/1.1\" 200 76 \"-\" \"HTTPie\"","service":"acquisitions-api","timestamp":"2026-09-02T01:41:06.331Z"}
+{"level":"info","message":"::1 - - [02/Sep/2026:01:41:06 +0000] \"GET /health HTTP/1.1\" 200 76 \"-\" \"HTTPie\"","service":"acquisitions-api","timestamp":"2026-09-02T01:41:06.697Z"}
+{"level":"info","message":"::1 - - [02/Sep/2026:01:41:07 +0000] \"GET /health HTTP/1.1\" 200 73 \"-\" \"HTTPie\"","service":"acquisitions-api","timestamp":"2026-09-02T01:41:07.075Z"}
+{"level":"info","message":"::1 - - [02/Sep/2026:01:41:07 +0000] \"GET /health HTTP/1.1\" 200 76 \"-\" \"HTTPie\"","service":"acquisitions-api","timestamp":"2026-09-02T01:41:07.563Z"}
+{"level":"info","message":"::1 - - [02/Sep/2026:01:41:07 +0000] \"GET /health HTTP/1.1\" 200 73 \"-\" \"HTTPie\"","service":"acquisitions-api","timestamp":"2026-09-02T01:41:07.870Z"}
+{"level":"info","message":"::1 - - [02/Sep/2026:01:41:08 +0000] \"GET /health HTTP/1.1\" 200 75 \"-\" \"HTTPie\"","service":"acquisitions-api","timestamp":"2026-09-02T01:41:08.247Z"}
+{"level":"info","message":"::1 - - [02/Sep/2026:01:42:07 +0000] \"GET /health HTTP/1.1\" 200 75 \"-\" \"HTTPie\"","service":"acquisitions-api","timestamp":"2026-09-02T01:42:07.534Z"}
+{"level":"info","message":"::1 - - [02/Sep/2026:01:42:08 +0000] \"GET /health HTTP/1.1\" 200 75 \"-\" \"HTTPie\"","service":"acquisitions-api","timestamp":"2026-09-02T01:42:08.383Z"}
+{"level":"info","message":"::1 - - [02/Sep/2026:01:42:09 +0000] \"GET /health HTTP/1.1\" 200 75 \"-\" \"HTTPie\"","service":"acquisitions-api","timestamp":"2026-09-02T01:42:09.316Z"}
+{"level":"info","message":"::1 - - [02/Sep/2026:01:42:09 +0000] \"GET /health HTTP/1.1\" 200 75 \"-\" \"HTTPie\"","service":"acquisitions-api","timestamp":"2026-09-02T01:42:09.663Z"}
+{"level":"info","message":"::1 - - [02/Sep/2026:01:42:10 +0000] \"GET /health HTTP/1.1\" 200 75 \"-\" \"HTTPie\"","service":"acquisitions-api","timestamp":"2026-09-02T01:42:10.185Z"}
+{"level":"info","message":"::1 - - [02/Sep/2026:01:42:10 +0000] \"GET /health HTTP/1.1\" 200 73 \"-\" \"HTTPie\"","service":"acquisitions-api","timestamp":"2026-09-02T01:42:10.787Z"}
+{"level":"info","message":"::1 - - [02/Sep/2026:01:42:11 +0000] \"GET /health HTTP/1.1\" 200 75 \"-\" \"HTTPie\"","service":"acquisitions-api","timestamp":"2026-09-02T01:42:11.344Z"}
+{"level":"info","message":"::1 - - [02/Sep/2026:01:42:11 +0000] \"GET /health HTTP/1.1\" 200 75 \"-\" \"HTTPie\"","service":"acquisitions-api","timestamp":"2026-09-02T01:42:11.864Z"}
+{"level":"info","message":"::1 - - [02/Sep/2026:01:42:12 +0000] \"GET /health HTTP/1.1\" 200 73 \"-\" \"HTTPie\"","service":"acquisitions-api","timestamp":"2026-09-02T01:42:12.464Z"}
+{"level":"info","message":"::1 - - [02/Sep/2026:01:42:12 +0000] \"GET /health HTTP/1.1\" 200 76 \"-\" \"HTTPie\"","service":"acquisitions-api","timestamp":"2026-09-02T01:42:12.884Z"}
+{"level":"info","message":"::1 - - [02/Sep/2026:01:42:13 +0000] \"GET /health HTTP/1.1\" 200 76 \"-\" \"HTTPie\"","service":"acquisitions-api","timestamp":"2026-09-02T01:42:13.639Z"}
+{"level":"info","message":"::1 - - [02/Sep/2026:01:42:14 +0000] \"GET /health HTTP/1.1\" 200 76 \"-\" \"HTTPie\"","service":"acquisitions-api","timestamp":"2026-09-02T01:42:14.094Z"}
+{"level":"info","message":"::1 - - [02/Sep/2026:01:42:14 +0000] \"GET /health HTTP/1.1\" 200 76 \"-\" \"HTTPie\"","service":"acquisitions-api","timestamp":"2026-09-02T01:42:14.515Z"}
+{"level":"info","message":"::1 - - [02/Sep/2026:01:42:14 +0000] \"GET /health HTTP/1.1\" 200 76 \"-\" \"HTTPie\"","service":"acquisitions-api","timestamp":"2026-09-02T01:42:14.928Z"}
+{"level":"info","message":"::1 - - [02/Sep/2026:01:42:15 +0000] \"GET /health HTTP/1.1\" 200 76 \"-\" \"HTTPie\"","service":"acquisitions-api","timestamp":"2026-09-02T01:42:15.389Z"}
+{"level":"info","message":"::1 - - [02/Sep/2026:01:42:15 +0000] \"GET /health HTTP/1.1\" 200 76 \"-\" \"HTTPie\"","service":"acquisitions-api","timestamp":"2026-09-02T01:42:15.806Z"}
+{"level":"info","message":"::1 - - [02/Sep/2026:01:42:16 +0000] \"GET /health HTTP/1.1\" 200 76 \"-\" \"HTTPie\"","service":"acquisitions-api","timestamp":"2026-09-02T01:42:16.265Z"}
+{"level":"info","message":"::1 - - [02/Sep/2026:01:42:16 +0000] \"GET /health HTTP/1.1\" 200 76 \"-\" \"HTTPie\"","service":"acquisitions-api","timestamp":"2026-09-02T01:42:16.754Z"}
+{"level":"info","message":"::1 - - [02/Sep/2026:01:42:17 +0000] \"GET /health HTTP/1.1\" 200 76 \"-\" \"HTTPie\"","service":"acquisitions-api","timestamp":"2026-09-02T01:42:17.194Z"}
+{"level":"info","message":"::1 - - [02/Sep/2026:01:42:17 +0000] \"GET /health HTTP/1.1\" 200 76 \"-\" \"HTTPie\"","service":"acquisitions-api","timestamp":"2026-09-02T01:42:17.680Z"}
+{"level":"info","message":"::1 - - [02/Sep/2026:01:42:18 +0000] \"GET /health HTTP/1.1\" 200 76 \"-\" \"HTTPie\"","service":"acquisitions-api","timestamp":"2026-09-02T01:42:18.118Z"}
+{"level":"info","message":"::1 - - [02/Sep/2026:01:42:18 +0000] \"GET /health HTTP/1.1\" 200 76 \"-\" \"HTTPie\"","service":"acquisitions-api","timestamp":"2026-09-02T01:42:18.549Z"}
+{"level":"info","message":"::1 - - [02/Sep/2026:01:42:18 +0000] \"GET /health HTTP/1.1\" 200 76 \"-\" \"HTTPie\"","service":"acquisitions-api","timestamp":"2026-09-02T01:42:18.962Z"}
+{"level":"info","message":"::1 - - [02/Sep/2026:01:42:19 +0000] \"GET /health HTTP/1.1\" 200 74 \"-\" \"HTTPie\"","service":"acquisitions-api","timestamp":"2026-09-02T01:42:19.429Z"}
+{"level":"info","message":"::1 - - [02/Sep/2026:01:42:19 +0000] \"GET /health HTTP/1.1\" 200 76 \"-\" \"HTTPie\"","service":"acquisitions-api","timestamp":"2026-09-02T01:42:19.895Z"}
+{"level":"info","message":"::1 - - [02/Sep/2026:01:42:20 +0000] \"GET /health HTTP/1.1\" 200 76 \"-\" \"HTTPie\"","service":"acquisitions-api","timestamp":"2026-09-02T01:42:20.286Z"}
+{"level":"info","message":"::1 - - [02/Sep/2026:01:42:20 +0000] \"GET /health HTTP/1.1\" 200 76 \"-\" \"HTTPie\"","service":"acquisitions-api","timestamp":"2026-09-02T01:42:20.681Z"}
+{"level":"info","message":"::1 - - [02/Sep/2026:01:42:21 +0000] \"GET /health HTTP/1.1\" 200 76 \"-\" \"HTTPie\"","service":"acquisitions-api","timestamp":"2026-09-02T01:42:21.108Z"}
+{"level":"info","message":"::1 - - [02/Sep/2026:01:42:21 +0000] \"GET /health HTTP/1.1\" 200 76 \"-\" \"HTTPie\"","service":"acquisitions-api","timestamp":"2026-09-02T01:42:21.463Z"}
+{"level":"info","message":"::1 - - [02/Sep/2026:01:42:21 +0000] \"GET /health HTTP/1.1\" 200 76 \"-\" \"HTTPie\"","service":"acquisitions-api","timestamp":"2026-09-02T01:42:21.865Z"}
+{"level":"info","message":"::1 - - [02/Sep/2026:01:42:22 +0000] \"GET /health HTTP/1.1\" 200 76 \"-\" \"HTTPie\"","service":"acquisitions-api","timestamp":"2026-09-02T01:42:22.177Z"}
+{"level":"info","message":"::1 - - [02/Sep/2026:01:42:22 +0000] \"GET /health HTTP/1.1\" 200 76 \"-\" \"HTTPie\"","service":"acquisitions-api","timestamp":"2026-09-02T01:42:22.569Z"}
+{"level":"info","message":"::1 - - [02/Sep/2026:01:42:22 +0000] \"GET /health HTTP/1.1\" 200 76 \"-\" \"HTTPie\"","service":"acquisitions-api","timestamp":"2026-09-02T01:42:22.897Z"}
+{"level":"info","message":"::1 - - [02/Sep/2026:01:42:23 +0000] \"GET /health HTTP/1.1\" 200 76 \"-\" \"HTTPie\"","service":"acquisitions-api","timestamp":"2026-09-02T01:42:23.231Z"}
+{"level":"info","message":"::1 - - [02/Sep/2026:01:42:23 +0000] \"GET /health HTTP/1.1\" 200 76 \"-\" \"HTTPie\"","service":"acquisitions-api","timestamp":"2026-09-02T01:42:23.534Z"}
+{"level":"info","message":"::1 - - [02/Sep/2026:01:42:23 +0000] \"GET /health HTTP/1.1\" 200 76 \"-\" \"HTTPie\"","service":"acquisitions-api","timestamp":"2026-09-02T01:42:23.892Z"}
+{"level":"info","message":"::1 - - [02/Sep/2026:01:42:24 +0000] \"GET /health HTTP/1.1\" 200 75 \"-\" \"HTTPie\"","service":"acquisitions-api","timestamp":"2026-09-02T01:42:24.262Z"}
+{"level":"info","message":"::1 - - [02/Sep/2026:01:42:24 +0000] \"GET /health HTTP/1.1\" 200 75 \"-\" \"HTTPie\"","service":"acquisitions-api","timestamp":"2026-09-02T01:42:24.929Z"}
+{"level":"info","message":"::1 - - [02/Sep/2026:01:42:25 +0000] \"GET /health HTTP/1.1\" 200 76 \"-\" \"HTTPie\"","service":"acquisitions-api","timestamp":"2026-09-02T01:42:25.228Z"}
+{"level":"info","message":"::1 - - [02/Sep/2026:01:42:25 +0000] \"GET /health HTTP/1.1\" 200 76 \"-\" \"HTTPie\"","service":"acquisitions-api","timestamp":"2026-09-02T01:42:25.524Z"}
+{"level":"info","message":"::1 - - [02/Sep/2026:01:42:25 +0000] \"GET /health HTTP/1.1\" 200 75 \"-\" \"HTTPie\"","service":"acquisitions-api","timestamp":"2026-09-02T01:42:25.827Z"}
+{"level":"info","message":"::1 - - [02/Sep/2026:01:42:26 +0000] \"GET /health HTTP/1.1\" 200 76 \"-\" \"HTTPie\"","service":"acquisitions-api","timestamp":"2026-09-02T01:42:26.224Z"}
+{"level":"info","message":"::1 - - [02/Sep/2026:01:42:26 +0000] \"GET /health HTTP/1.1\" 200 76 \"-\" \"HTTPie\"","service":"acquisitions-api","timestamp":"2026-09-02T01:42:26.515Z"}
+{"level":"info","message":"::1 - - [02/Sep/2026:01:43:29 +0000] \"GET /health HTTP/1.1\" 200 75 \"-\" \"HTTPie\"","service":"acquisitions-api","timestamp":"2026-09-02T01:43:29.341Z"}
+{"level":"info","message":"::1 - - [02/Sep/2026:01:43:29 +0000] \"GET /health HTTP/1.1\" 200 75 \"-\" \"HTTPie\"","service":"acquisitions-api","timestamp":"2026-09-02T01:43:29.922Z"}
+{"level":"info","message":"::1 - - [02/Sep/2026:01:43:30 +0000] \"GET /health HTTP/1.1\" 200 75 \"-\" \"HTTPie\"","service":"acquisitions-api","timestamp":"2026-09-02T01:43:30.393Z"}
+{"level":"info","message":"::1 - - [02/Sep/2026:01:43:30 +0000] \"GET /health HTTP/1.1\" 200 75 \"-\" \"HTTPie\"","service":"acquisitions-api","timestamp":"2026-09-02T01:43:30.849Z"}
+{"level":"info","message":"::1 - - [02/Sep/2026:01:43:31 +0000] \"GET /health HTTP/1.1\" 200 74 \"-\" \"HTTPie\"","service":"acquisitions-api","timestamp":"2026-09-02T01:43:31.312Z"}
+{"ip":"::1","level":"warn","message":"Rate limit request blocked","method":"GET","path":"/health","service":"acquisitions-api","timestamp":"2026-09-02T01:43:31.766Z","userAgent":"HTTPie"}
+{"level":"info","message":"::1 - - [02/Sep/2026:01:43:31 +0000] \"GET /health HTTP/1.1\" 429 59 \"-\" \"HTTPie\"","service":"acquisitions-api","timestamp":"2026-09-02T01:43:31.768Z"}
+{"ip":"::1","level":"warn","message":"Rate limit request blocked","method":"GET","path":"/health","service":"acquisitions-api","timestamp":"2026-09-02T01:43:32.259Z","userAgent":"HTTPie"}
+{"level":"info","message":"::1 - - [02/Sep/2026:01:43:32 +0000] \"GET /health HTTP/1.1\" 429 59 \"-\" \"HTTPie\"","service":"acquisitions-api","timestamp":"2026-09-02T01:43:32.261Z"}
+{"ip":"::1","level":"warn","message":"Rate limit request blocked","method":"GET","path":"/health","service":"acquisitions-api","timestamp":"2026-09-02T01:43:32.866Z","userAgent":"HTTPie"}
+{"level":"info","message":"::1 - - [02/Sep/2026:01:43:32 +0000] \"GET /health HTTP/1.1\" 429 59 \"-\" \"HTTPie\"","service":"acquisitions-api","timestamp":"2026-09-02T01:43:32.868Z"}

@@ -7,6 +7,7 @@
     "#config/*": "./src/config/*.js",
     "#controllers/*": "./src/controllers/*.js",
     "#models/*": "./src/models/*.js",
+    "#middleware/*": "./src/middleware/*.js",
     "#routes/*": "./src/routes/*.js",
     "#services/*": "./src/services/*.js",
     "#utils/*": "./src/utils/*.js",
@@ -35,6 +36,8 @@
   },
   "homepage": "https://github.com/stillonwarpath/acquisitions#readme",
   "dependencies": {
+    "@arcjet/inspect": "^1.11.0",
+    "@arcjet/node": "^1.11.0",
     "@neondatabase/serverless": "^1.1.0",
     "bcrypt": "^6.0.0",
     "cookie-parser": "^1.4.7",
